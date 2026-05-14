@@ -1,0 +1,12 @@
+
+
+Nombre de la herramienta de IA generativa empleada-> Claude.ai
+Indicación de si se utilizó una cuenta gratuita o de pago-> Cuenta gratuita
+Listado completo de los prompts utilizados durante el desarrollo
+//1
+Tengo este codigo que procesa una matriz de cadenas de texto
+(Strings) para calcular, de manera concurrente, la frecuencia de aparición de un término especifico. Tengo un error de que al momento de ejecutarlo el resultado me da 0, Ayudame con una posible mejora para esto
+//2
+y hay alguna mejora que pueda hacer para mejorar este codigo ?
+//3
+ayudame  a implementar esas mejorar a mi codigo
